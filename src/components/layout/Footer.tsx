@@ -18,6 +18,7 @@ export function Footer() {
           <h4 className="font-semibold mb-4">Quick Links</h4>
           <div className="space-y-2 text-white/60 text-sm">
             <Link href="/about" className="block hover:text-accent-cyan">About Us</Link>
+            <Link href="/our-staff" className="block hover:text-accent-cyan">Our Staff</Link>
             <Link href="/courses" className="block hover:text-accent-cyan">Courses</Link>
             <Link href="/gallery" className="block hover:text-accent-cyan">Gallery</Link>
             <Link href="/locate-us" className="block hover:text-accent-cyan">Locate Us</Link>

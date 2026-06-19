@@ -22,3 +22,14 @@ export function telLink() {
 export function igLink() {
   return `https://instagram.com/${INSTAGRAM}`;
 }
+
+export function staffTelLink(phone: string) {
+  const digits = phone.replace(/\D/g, "");
+  return `tel:+91${digits}`;
+}
+
+export function staffWaLink(phone: string, name: string) {
+  const digits = phone.replace(/\D/g, "");
+  const msg = `Hi ${name}, I would like to inquire about Education Hub Chhattisgarh.`;
+  return `https://wa.me/91${digits}?text=${encodeURIComponent(msg)}`;
+}

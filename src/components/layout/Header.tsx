@@ -8,6 +8,7 @@ import { SITE_NAME, igLink } from "@/lib/utils";
 const nav = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
+  { href: "/our-staff", label: "Our Staff" },
   { href: "/courses", label: "Courses" },
   { href: "/gallery", label: "Gallery" },
   { href: "/locate-us", label: "Locate Us" },
